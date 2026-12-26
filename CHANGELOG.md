@@ -28,3 +28,10 @@ this repository adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
   5–60 minute timer, volume, breathing circle, screen wake lock. No dependencies.
 - Repository created from `ScaleMeNow/GITHUB-TEMPLATE` (bundles A–E), MIT
   licence, served by GitHub Pages from `main`.
+
+### Fixed
+
+- An update no longer empties the offline copy of the other projects on
+  `fschmutz.github.io`: the service worker deletes only its own old caches.
+- A new version is stored past the browser's own cache, so it never keeps the
+  page of the previous release.
